@@ -6,6 +6,13 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  // Keep old WordPress URLs working.
+  redirects() {
+    return [
+      { source: "/elementor-1746", destination: "/testimonials", permanent: true },
+      { source: "/elementor-1770", destination: "/privacy-policy", permanent: true },
+    ];
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {
