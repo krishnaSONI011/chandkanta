@@ -37,12 +37,13 @@ export default function FaqPage() {
       />
 
       <section className="bg-gradient-to-b from-cream to-white py-14 sm:py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[260px_1fr] lg:gap-14">
+        {/* grid-cols-1 / minmax(0,1fr) keep the scrolling topic strip from widening the page on mobile */}
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-14">
           {/* Topic nav */}
-          <aside className="lg:sticky lg:top-32 lg:self-start">
+          <aside className="min-w-0 lg:sticky lg:top-32 lg:self-start">
             <nav aria-label="FAQ topics">
               <p className="text-xs font-semibold tracking-[0.2em] text-brand-600 uppercase">Topics</p>
-              <ul className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 lg:mx-0 lg:flex-col lg:gap-1 lg:px-0">
+              <ul className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 lg:flex-col lg:flex-nowrap lg:gap-1">
                 {faqGroups.map((g) => (
                   <li key={g.id} className="shrink-0">
                     <a
@@ -75,7 +76,7 @@ export default function FaqPage() {
           </aside>
 
           {/* Questions */}
-          <div className="space-y-12">
+          <div className="min-w-0 space-y-12">
             {faqGroups.map((g, gi) => (
               <section key={g.id} id={g.id} aria-labelledby={`${g.id}-title`} className="scroll-mt-32">
                 <h2 id={`${g.id}-title`} className="font-serif text-2xl font-bold text-plum-800 sm:text-3xl">

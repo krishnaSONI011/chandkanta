@@ -57,7 +57,7 @@ export default function PrivacyPolicyPage() {
       <PageHero eyebrow="Your privacy matters" title="Privacy Policy" subtitle={`Last updated on ${policyLastUpdated}`} />
 
       <section className="bg-gradient-to-b from-cream to-white py-14 sm:py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[260px_1fr] lg:gap-14">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-14">
           {/* Table of contents */}
           <aside className="lg:sticky lg:top-32 lg:self-start">
             <nav aria-label="Contents" className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-brand-100">
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
           </aside>
 
           {/* Policy text */}
-          <article className="rounded-3xl bg-white p-6 text-[15.5px] leading-relaxed text-muted shadow-sm ring-1 ring-brand-100 sm:p-10 lg:p-12">
+          <article className="min-w-0 rounded-3xl bg-white p-6 text-[15.5px] leading-relaxed text-muted shadow-sm ring-1 ring-brand-100 sm:p-10 lg:p-12">
             <div className="space-y-4 border-b border-brand-100 pb-8 text-ink">
               {policyIntro.map((b, i) => (
                 <Block key={i} block={b} />
