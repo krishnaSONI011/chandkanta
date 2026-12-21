@@ -37,7 +37,7 @@ export default function Header() {
   const logo = (
     <Link href="/" aria-label={`${site.name} – Home`} className="shrink-0" onClick={() => setOpen(false)}>
       <Image
-        src="/logo.webp"
+        src="/logo.png"
         alt={site.name}
         width={1091}
         height={662}

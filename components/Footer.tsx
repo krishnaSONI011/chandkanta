@@ -36,7 +36,7 @@ export default function Footer() {
       <div className="relative mx-auto grid max-w-7xl gap-12 px-4 pt-16 pb-10 sm:px-6 md:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1.1fr_0.9fr]">
         <div>
           <Link href="/" className="inline-block rounded-2xl bg-white p-3 shadow-lg">
-            <Image src="/logo.webp" alt={site.name} width={1091} height={662} className="h-24 w-auto" />
+            <Image src="/logo.png" alt={site.name} width={1091} height={662} className="h-24 w-auto" />
           </Link>
           <p className="mt-6 text-sm leading-relaxed">{site.description}</p>
         </div>
